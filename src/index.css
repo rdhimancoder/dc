@@ -1,0 +1,130 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-accent: #2563EB;
+  --color-accent-bright: #60A5FA;
+  --color-success: #059669;
+  --color-success-bright: #34D399;
+
+  --color-light-primary: #111216;
+  --color-light-on-primary: #F8F8F6;
+  --color-light-primary-container: #E4E4E7;
+  --color-light-on-primary-container: #18181B;
+  --color-light-secondary: #2563EB;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #DBEAFE;
+  --color-light-on-secondary-container: #1E3A8A;
+  --color-light-surface: #F8F8F6;
+  --color-light-surface-dim: #EEEEEC;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F3F3F0;
+  --color-light-surface-container: #EBEBE7;
+  --color-light-surface-container-high: #E2E2DD;
+  --color-light-on-surface: #111216;
+  --color-light-on-surface-variant: #52525B;
+  --color-light-outline: #71717A;
+  --color-light-outline-variant: #D4D4D8;
+
+  --color-dark-primary: #F8F8F6;
+  --color-dark-on-primary: #0B0C0F;
+  --color-dark-primary-container: #27272A;
+  --color-dark-on-primary-container: #F4F4F5;
+  --color-dark-secondary: #60A5FA;
+  --color-dark-on-secondary: #091124;
+  --color-dark-secondary-container: #1E293B;
+  --color-dark-on-secondary-container: #BFDBFE;
+  --color-dark-surface: #0B0C0F;
+  --color-dark-surface-dim: #07080A;
+  --color-dark-surface-container-lowest: #07080A;
+  --color-dark-surface-container-low: #12141A;
+  --color-dark-surface-container: #181B22;
+  --color-dark-surface-container-high: #22252E;
+  --color-dark-on-surface: #F4F4F5;
+  --color-dark-on-surface-variant: #A1A1AA;
+  --color-dark-outline: #71717A;
+  --color-dark-outline-variant: #272A34;
+
+  --font-display: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-headline: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-title: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-body: "DM Sans", system-ui, sans-serif;
+  --font-label: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: auto;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+}
+
+@keyframes phraseSwap {
+  0% {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.phrase-animate {
+  animation: phraseSwap 380ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .phrase-animate {
+    animation: none;
+  }
+}
+
+#studio-canvas-wrapper canvas {
+  touch-action: pan-y;
+}
+@keyframes marquee-scroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-\[marquee-scroll_36s_linear_infinite\] {
+    animation: none;
+  }
+}
+
+.dhiman-marquee-scroller {
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  -webkit-overflow-scrolling: touch;
+  touch-action: pan-x;
+  mask-image: linear-gradient(to right, transparent, black 5%, black 95%, transparent);
+  -webkit-mask-image: linear-gradient(to right, transparent, black 5%, black 95%, transparent);
+}
+
+.dhiman-marquee-scroller::-webkit-scrollbar {
+  display: none;
+}
+
+.dhiman-marquee-track {
+  display: flex;
+  width: max-content;
+}
+
+.dhiman-marquee-group {
+  display: flex;
+  align-items: stretch;
+  flex-shrink: 0;
+}

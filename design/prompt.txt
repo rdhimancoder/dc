@@ -1,0 +1,57 @@
+Build a complete, responsive landing page web application for **Dhiman Codes** (custom web development and ERP software studio in India) using modern free open-source technologies: React, TypeScript, Tailwind CSS, Three.js (`@react-three/fiber` and `@react-three/drei`), and Lenis smooth scrolling.
+### Important Attachment Note
+I am attaching my **Stitch mobile screen** (and any Stitch desktop/design export). Match its mobile layout rhythm, typography scale, dark/light theme adaptability, and mobile spacing on small viewports, while scaling cleanly into a modern, spacious architectural layout on desktop.
+### 1. Live 3D Studio Office Hero (`#hero`) — Scroll, Spatial & Touchable
+- **3D Scene**: Render an interactive 3D studio office where the creator is working at a desk with a laptop/dual monitors, mechanical keyboard, desk lamp, notebooks, and warm/cool studio lighting. Include graceful WebGL fallback UI if WebGL is unavailable on a device.
+- **Scroll Transition**: Tie scroll progress cleanly to camera movement through the 3D studio space—dollying forward past the desk setup and screen plane into the rest of the landing page with smooth easing.
+- **Spatial Browsing**: Add subtle spatial camera parallax/tilt based on pointer movement on desktop and touch drag / device orientation on mobile/touch screens.
+- **Touchable / Interactive 3D Objects**: Make key desk objects hoverable and clickable/tappable (with pointer cursor on hover, subtle highlight/scale feedback, and touch-friendly hit areas):
+  - **Desk Lamp**: Toggles studio/desk lighting mood.
+  - **Monitor / Code Screen**: Opens a live preview/modal or jumps to `#showcase`.
+  - **Notebook / ERP Ledger**: Opens details or jumps to `#pricing` / `#features`.
+  - **Contact / Phone or Coffee Mug**: Jumps to `#cta`.
+- **Hero Content & Stats**:
+  - Badge: `🚀 Custom Web Development & ERP Solutions for Indian Businesses`[cite: 2]
+  - Main Heading (`<h1>`): `We Build Websites That` with cycling/highlighted phrases: `Load Instantly`, `Drive More Sales`, `Rank on Google`, `Scale Effortlessly`, `Convert Visitors`, `Outperform Rivals`[cite: 2]
+  - Subtitle: `Premium website development services delivering stunning, high-performance digital experiences. From startups to enterprises in PAN India— we craft websites that convert visitors into customers.`[cite: 2]
+  - Primary CTA: `Start Your Project →` (scrolls to `#pricing`) | Secondary CTA: `View Our Work` (scrolls to `#showcase`)[cite: 2]
+  - Stats bar: `70+` Projects Delivered, `99%` Client Satisfaction, `15+` Cities Served, `4+` Years Experience[cite: 2]
+### 2. Top Navigation Bar (`#navbar`)
+- Brand: **Dhiman Codes**[cite: 2]
+- Nav links: `Services` (`#features`), `Work` (`#showcase`), `Benefits` (`#benefits`), `Pricing` (`#pricing`), `FAQ` (`#faq`)[cite: 2]
+- Controls: Dark/Light theme toggle (`🌙` / `☀️`), `Get Started` CTA (`#cta`), and responsive mobile drawer/menu[cite: 2].
+### 3. Trusted By Strip
+- Heading: `Trusted by businesses across India`[cite: 2]
+- Items:
+  - `Sakshit Electronics & Library` (`Electronics Showroom & Library`) — `https://www.sakshitelectronics.com`[cite: 2]
+  - `Bright Eyes Welfare Education Society` (`Educational Society`) — `https://www.bewes.org.in`[cite: 2]
+  - `Rural Urban Skill Development Institute` (`Skill Development Institute`) — `https://www.dkcsm.org.in`[cite: 2]
+### 4. Services Section (`#features`)
+- Header: `Our Services` | `Everything You Need to Dominate Online` | `From concept to deployment, we deliver comprehensive web solutions that drive real business results.`[cite: 2]
+- 6 cards/items:
+  1. `⚡ Lightning Fast Websites` — Sub-second load times with optimized code, CDN integration, and cutting-edge performance techniques.[cite: 2]
+  2. `🎨 Stunning UI/UX Design` — Pixel-perfect designs with intuitive user experiences that keep visitors engaged and converting.[cite: 2]
+  3. `📱 Mobile-First Responsive` — Flawless experiences across all devices. 70% of India's internet traffic is mobile — we prioritize it.[cite: 2]
+  4. `🔍 SEO Optimized` — Built-in SEO best practices ensuring your website ranks on Google and drives organic traffic.[cite: 2]
+  5. `🛡️ Secure & Reliable` — SSL certificates, regular security audits, and 99.9% uptime guarantee for peace of mind.[cite: 2]
+  6. `🏢 ERP & Management Systems` — Complete enterprise resource planning, stock management, billing systems, and institutional management solutions.[cite: 2]
+### 5. 4-Step Process Section
+- Header: `Our Process` | `From Idea to Launch in 4 Steps`[cite: 2]
+- Steps `01` Discovery, `02` Design, `03` Develop, `04` Launch with exact descriptions[cite: 2].
+### 6. Portfolio Showcase (`#showcase`) — Exact Order & Top-Corner New Badge
+- Header: `Portfolio` | `Projects That Speak Results` | `Real projects delivering exceptional digital experiences for real businesses.`[cite: 2]
+- Render all 6 projects in this **exact order**, with **Brotherss Travels** first and displaying a **top-corner `★ New` badge**:
+  1. **Brotherss Travels** (`https://brothersstravels.com/`) — Badge: `★ New` | Tag: `Travel & Transit Platform` | Desc: `Himalayan tour and mountain cab booking web platform featuring route packages, fare estimation, and booking inquiry workflows.` | Client: `Client: Mr. Sumit Ahlawat` | Link: `Visit Project →`[cite: 2]
+  2. **Rural Urban Skill Development Institute** (`https://www.dkcsm.org.in`) — Tag: `Institute Management ERP` | Desc: `Complete institute management ERP covering student enrollment, attendance, fee management, course scheduling, certifications, and comprehensive reporting.` | Client: `Client: Mr. Devender Kaushik` | Link: `Visit Project →`[cite: 2]
+  3. **Bright Eyes Welfare Education Society** (`https://www.bewes.org.in`) — Tag: `Education Society Website` | Desc: `Professional education society website showcasing programs, admissions, events, and organizational impact — connecting communities with educational opportunities.` | Client: `Client: Mr. Anil Kumar` | Link: `Visit Project →`[cite: 2]
+  4. **Sakshit Electronics & Library** (`https://www.sakshitelectronics.com`) — Tag: `Stock Management & Billing` | Desc: `Complete Electronics Stock Management, automated Bill Maker, and Library Management Web Application — streamlining daily operations and inventory tracking.` | Client: `Client: Mr. Dixit Sharma` | Link: `Visit Project →`[cite: 2]
+  5. **Rajiv Gandhi Computer Shaksarta Mission** (`https://rdhimancoder.github.io/rgcsm/`) — Tag: `Institute's Landing Page Demo` | Desc: `A front-end development project aimed at redesigning the web presence for the Rajiv Gandhi Computer Saksharta Mission.` | Client: `Client: Dr. K. P. Singh` | Link: `Visit Project →`[cite: 2]
+  6. **MACS Academy** (`https://rdhimancoder.github.io/macs/`) — Tag: `Academy Website` | Desc: `A front-end development project aimed at redesigning the web presence for the MACS Academy.` | Client: `Client: Mr. Rajesh Kangra` | Link: `Visit Project →`[cite: 2]
+### 7. Benefits, Testimonials, Pricing, FAQ, CTA & Footer
+- **Benefits (`#benefits`)**: `The Dhiman Codes Advantage` — Metrics: `Page Speed Score` (`98/100`), `SEO Score` (`95/100`), `Uptime` (`99.9%`), `Conversion Rate` (`+180%`)[cite: 2]. Four points: `India-Wide Expertise`, `Dedicated Project Manager`, `Post-Launch Support` (30 days free maintenance), `Transparent Pricing`[cite: 2].
+- **Testimonials (`#testimonials`)**: `What Our Clients Say` — 5-star cards (`★★★★★`) with initials (`DS`, `AK`, `DK`) for `Dixit Sharma` (`Owner, Sakshit Electronics & Library`), `Anil Kumar` (`Owner, Bright Eyes Welfare Education Society`), and `Devender Kaushik` (`Owner, Rural Urban Skill Development Institute`)[cite: 2].
+- **Pricing (`#pricing`)**: `Simple, Transparent Pricing` (`Choose the perfect plan for your business. No hidden fees. GST included.`) — `Starter` (`₹10K one-time`), `Professional` (`₹55K one-time`, `Most Popular`), `Enterprise` (`₹1L+ custom`) with all listed deliverables and buttons[cite: 2].
+- **FAQ (`#faq`)**: `Frequently Asked Questions` — Interactive accordion covering delivery timelines, PAN India service, tech stack, custom ERP systems, payment milestones, and hosting/support[cite: 2].
+- **CTA (`#cta`)**: `Ready to Build Something Amazing?` (`Let's discuss your project and turn your vision into a stunning digital reality. Free consultation, no obligations.`) with `💬 Chat on WhatsApp` (`https://wa.me/917027457266`) and `📧 Send an Email` (`mailto:rdhimancoder@gmail.com`)[cite: 2].
+- **Footer**: 4 columns (`Dhiman Codes`, `Services`, `Projects`, `Contact` with `rdhimancoder@gmail.com`, `+91 72068 50065`, `Privacy Policy`, `Pan India Service`), `© 2026 Dhiman Codes. All rights reserved.`, and **inline SVG vector icons** (no plain text labels) for X/Twitter (`https://www.x.com/dhimancodes0001`), LinkedIn (`https://www.linkedin.com/in/rajiv-dhiman-370304394`), GitHub (`https://github.com/rdhimancoder`), and Instagram (`https://www.instagram.com/dhiman.codes`)[cite: 2].
+Write clean, modular code with well-organized components so it runs smoothly in Google AI Studio and can be exported or deployed easily. You can hotlink images from the html

@@ -1,0 +1,1060 @@
+<!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dhiman Codes — Mobile Studio &amp; ERP Landing Page</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="908fe23f456261aa===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#2563EB',
+        'accent-bright': '#60A5FA',
+        'success': '#059669',
+        'success-bright': '#34D399',
+        'light-primary': '#111216',
+        'light-on-primary': '#F8F8F6',
+        'light-primary-container': '#E4E4E7',
+        'light-on-primary-container': '#18181B',
+        'light-secondary': '#2563EB',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DBEAFE',
+        'light-on-secondary-container': '#1E3A8A',
+        'light-surface': '#F8F8F6',
+        'light-surface-dim': '#EEEEEC',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F3F0',
+        'light-surface-container': '#EBEBE7',
+        'light-surface-container-high': '#E2E2DD',
+        'light-on-surface': '#111216',
+        'light-on-surface-variant': '#52525B',
+        'light-outline': '#71717A',
+        'light-outline-variant': '#D4D4D8',
+        'light-inverse-surface': '#111216',
+        'light-inverse-on-surface': '#F8F8F6',
+        'dark-primary': '#F8F8F6',
+        'dark-on-primary': '#0B0C0F',
+        'dark-primary-container': '#27272A',
+        'dark-on-primary-container': '#F4F4F5',
+        'dark-secondary': '#60A5FA',
+        'dark-on-secondary': '#091124',
+        'dark-secondary-container': '#1E293B',
+        'dark-on-secondary-container': '#BFDBFE',
+        'dark-surface': '#0B0C0F',
+        'dark-surface-dim': '#07080A',
+        'dark-surface-container-lowest': '#07080A',
+        'dark-surface-container-low': '#12141A',
+        'dark-surface-container': '#181B22',
+        'dark-surface-container-high': '#22252E',
+        'dark-on-surface': '#F4F4F5',
+        'dark-on-surface-variant': '#A1A1AA',
+        'dark-outline': '#71717A',
+        'dark-outline-variant': '#272A34',
+        'dark-inverse-surface': '#F8F8F6',
+        'dark-inverse-on-surface': '#111216',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-md': '64px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-xl': ['64px', { lineHeight: '68px', letterSpacing: '-2px', fontWeight: '700' }],
+        'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-1.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.75px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '300ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    @keyframes phraseSwap {
+      0% { transform: translateY(6px); }
+      15% { transform: translateY(0); }
+      100% { transform: translateY(0); }
+    }
+    .phrase-animate {
+      animation: phraseSwap 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .phrase-animate { animation: none; }
+    }
+    #studio-canvas {
+      touch-action: pan-y;
+    }
+  </style>
+</head>
+<body class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased selection:bg-light-secondary selection:text-light-on-secondary">
+
+  <!-- =========================================================
+       FLOATING MOBILE NAVIGATION BAR (#navbar)
+       ========================================================= -->
+  <header id="navbar" class="fixed top-3 inset-x-0 z-50 px-gutter-md pointer-events-none">
+    <nav aria-label="Primary Navigation" class="pointer-events-auto rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest/90 dark:bg-dark-surface-container/90 backdrop-blur-md px-gutter-md py-2 flex items-center justify-between gap-gutter-sm">
+      <a href="#hero" class="flex items-center gap-gutter-sm shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent rounded-sm">
+        <span class="w-8 h-8 rounded-sm bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary flex items-center justify-center font-mono text-mono-sm" data-design-text-token="mono-sm">DC</span>
+        <span class="font-headline text-title-md text-light-on-surface dark:text-dark-on-surface tracking-tight" data-design-text-token="title-md">Dhiman Codes</span>
+      </a>
+
+      <div class="flex items-center gap-gutter-xs">
+        <button id="theme-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle dark or light theme" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface">
+          <span id="theme-icon" class="text-body-md" aria-hidden="true">☀️</span>
+        </button>
+
+        <button id="mobile-menu-btn" type="button" aria-label="Open navigation menu" aria-expanded="false" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Drawer -->
+    <div id="mobile-menu" class="hidden pointer-events-auto mt-2 rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container p-gutter-md">
+      <ul class="flex flex-col gap-gutter-xs">
+        <li><a href="#features" class="block py-2 font-label text-label-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-lg">Services</a></li>
+        <li><a href="#showcase" class="block py-2 font-label text-label-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-lg">Work</a></li>
+        <li><a href="#benefits" class="block py-2 font-label text-label-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-lg">Benefits</a></li>
+        <li><a href="#pricing" class="block py-2 font-label text-label-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-lg">Pricing</a></li>
+        <li><a href="#faq" class="block py-2 font-label text-label-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-lg">FAQ</a></li>
+        <li class="pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant">
+          <a href="#cta" class="inline-flex w-full items-center justify-center px-gutter-md py-3 rounded-DEFAULT bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg" data-design-text-token="label-lg">Get Started</a>
+        </li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         1. LIVE 3D STUDIO OFFICE HERO (#hero) — Mobile Portrait
+         ========================================================= -->
+    <section id="hero" class="relative min-h-screen w-full overflow-hidden border-b border-light-outline-variant dark:border-dark-outline-variant flex flex-col justify-end">
+      <!-- Live 3D WebGL Canvas -->
+      <canvas id="studio-canvas" class="absolute inset-0 w-full h-full block"></canvas>
+
+      <!-- Vertical Architectural Scrim for Mobile Readability -->
+      <div class="absolute inset-0 pointer-events-none bg-gradient-to-t from-light-surface via-light-surface/85 to-transparent dark:from-dark-surface dark:via-dark-surface/80 dark:to-transparent"></div>
+
+      <!-- Hero Content Stack -->
+      <div class="relative z-10 w-full px-gutter-md pt-24 pb-8 flex flex-col gap-gutter-md pointer-events-auto">
+        <!-- Badge -->
+        <div class="inline-flex items-center gap-gutter-sm px-3 py-1.5 rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container self-start">
+          <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Studio active" class="inline-block w-2 h-2 rounded-full bg-success dark:bg-success-bright shrink-0"></span>
+          <span class="font-mono text-mono-sm text-light-on-surface dark:text-dark-on-surface" data-design-text-token="mono-sm">🚀 Custom Web &amp; ERP Studio · India</span>
+        </div>
+
+        <!-- Headline -->
+        <h1 class="font-display text-display-xl-mobile text-light-on-surface dark:text-dark-on-surface text-balance" data-design-text-token="display-xl-mobile">
+          We Build Websites That
+          <span class="block text-light-secondary dark:text-dark-secondary mt-0.5">
+            <span id="rotating-phrase" class="inline-block">Load Instantly</span>
+          </span>
+        </h1>
+
+        <!-- Subheadline -->
+        <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+          Premium website development services delivering stunning, high-performance digital experiences. From startups to enterprises in PAN India— we craft websites that convert visitors into customers.
+        </p>
+
+        <!-- Primary & Secondary CTAs -->
+        <div class="grid grid-cols-1 gap-gutter-sm">
+          <a href="#pricing" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-DEFAULT bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Start Your Project →</span>
+          </a>
+
+          <a href="#showcase" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-DEFAULT border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">View Our Work</span>
+          </a>
+        </div>
+
+        <!-- Touch-Friendly 3D Studio HUD -->
+        <div id="studio-hud" class="rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest/90 dark:bg-dark-surface-container/90 p-3 backdrop-blur-md">
+          <div class="flex items-center justify-between gap-gutter-sm mb-1">
+            <span class="font-mono text-mono-sm text-light-secondary dark:text-dark-secondary uppercase" data-design-text-token="mono-sm">3D Studio · Tap Props</span>
+            <span class="font-mono text-mono-sm text-success dark:text-success-bright" data-design-text-token="mono-sm">LIVE</span>
+          </div>
+          <p id="hud-message" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">
+            Tap the lamp or monitor in 3D, or toggle below.
+          </p>
+          <div class="flex flex-wrap items-center gap-gutter-xs mt-2 pt-2 border-t border-light-outline-variant dark:border-dark-outline-variant">
+            <button type="button" id="btn-lamp" class="px-2.5 py-1.5 rounded-sm border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low font-mono text-mono-sm text-light-on-surface dark:text-dark-on-surface" data-design-text-token="mono-sm">Lamp: ON</button>
+            <button type="button" id="btn-monitor" class="px-2.5 py-1.5 rounded-sm border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low font-mono text-mono-sm text-light-on-surface dark:text-dark-on-surface" data-design-text-token="mono-sm">Screen: ERP</button>
+          </div>
+        </div>
+
+        <!-- 4 Metrics Strip (2x2) -->
+        <dl class="pt-gutter-md border-t border-light-outline-variant dark:border-dark-outline-variant grid grid-cols-2 gap-gutter-md">
+          <div class="flex flex-col gap-0.5">
+            <dt class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="mono-sm">Projects Delivered</dt>
+            <dd class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface tabular-nums" data-design-text-token="headline-md">70+</dd>
+          </div>
+          <div class="flex flex-col gap-0.5">
+            <dt class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="mono-sm">Client Satisfaction</dt>
+            <dd class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface tabular-nums" data-design-text-token="headline-md">99%</dd>
+          </div>
+          <div class="flex flex-col gap-0.5">
+            <dt class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="mono-sm">Cities Served</dt>
+            <dd class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface tabular-nums" data-design-text-token="headline-md">15+</dd>
+          </div>
+          <div class="flex flex-col gap-0.5">
+            <dt class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="mono-sm">Years Experience</dt>
+            <dd class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface tabular-nums" data-design-text-token="headline-md">4+</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         2. TRUSTED BY STRIP
+         ========================================================= -->
+    <section aria-label="Trusted Clients" class="border-b border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low py-gutter-lg px-gutter-md">
+      <div class="flex flex-col gap-gutter-md">
+        <p class="font-mono text-mono-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="mono-md">
+          Trusted by businesses across India
+        </p>
+        <div class="flex flex-col gap-gutter-sm">
+          <a href="https://www.sakshitelectronics.com" target="_blank" rel="noopener noreferrer" class="flex flex-col gap-0.5 p-gutter-md rounded-DEFAULT border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container">
+            <span class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Sakshit Electronics &amp; Library</span>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="mono-sm">Electronics Showroom &amp; Library</span>
+          </a>
+          <a href="https://www.bewes.org.in" target="_blank" rel="noopener noreferrer" class="flex flex-col gap-0.5 p-gutter-md rounded-DEFAULT border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container">
+            <span class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Bright Eyes Welfare Education Society</span>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="mono-sm">Educational Society</span>
+          </a>
+          <a href="https://www.dkcsm.org.in" target="_blank" rel="noopener noreferrer" class="flex flex-col gap-0.5 p-gutter-md rounded-DEFAULT border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container">
+            <span class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Rural Urban Skill Development Institute</span>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="mono-sm">Skill Development Institute</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. SERVICES SECTION (#features)
+         ========================================================= -->
+    <section id="features" class="py-12 px-gutter-md border-b border-light-outline-variant dark:border-dark-outline-variant">
+      <div class="flex flex-col gap-gutter-sm mb-gutter-lg">
+        <span class="font-mono text-mono-md text-light-secondary dark:text-dark-secondary uppercase" data-design-text-token="mono-md">Our Services</span>
+        <h2 class="font-headline text-display-lg-mobile text-light-on-surface dark:text-dark-on-surface text-balance" data-design-text-token="display-lg-mobile">Everything You Need to Dominate Online</h2>
+        <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+          From concept to deployment, we deliver comprehensive web solutions that drive real business results.
+        </p>
+      </div>
+
+      <div class="flex flex-col border-t border-l border-light-outline-variant dark:border-dark-outline-variant">
+        <article class="p-gutter-md border-r border-b border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface flex flex-col gap-gutter-xs">
+          <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">⚡ Lightning Fast Websites</h3>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">Sub-second load times with optimized code, CDN integration, and cutting-edge performance techniques.</p>
+        </article>
+        <article class="p-gutter-md border-r border-b border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface flex flex-col gap-gutter-xs">
+          <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">🎨 Stunning UI/UX Design</h3>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">Pixel-perfect designs with intuitive user experiences that keep visitors engaged and converting.</p>
+        </article>
+        <article class="p-gutter-md border-r border-b border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface flex flex-col gap-gutter-xs">
+          <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">📱 Mobile-First Responsive</h3>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">Flawless experiences across all devices. 70% of India&#39;s internet traffic is mobile — we prioritize it.</p>
+        </article>
+        <article class="p-gutter-md border-r border-b border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface flex flex-col gap-gutter-xs">
+          <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">🔍 SEO Optimized</h3>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">Built-in SEO best practices ensuring your website ranks on Google and drives organic traffic.</p>
+        </article>
+        <article class="p-gutter-md border-r border-b border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface flex flex-col gap-gutter-xs">
+          <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">🛡️ Secure &amp; Reliable</h3>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">SSL certificates, regular security audits, and 99.9% uptime guarantee for peace of mind.</p>
+        </article>
+        <article class="p-gutter-md border-r border-b border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container flex flex-col gap-gutter-xs">
+          <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">🏢 ERP &amp; Management Systems</h3>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">Complete enterprise resource planning, stock management, billing systems, and institutional management solutions.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. 4-STEP PROCESS SECTION
+         ========================================================= -->
+    <section class="py-12 px-gutter-md bg-light-surface-container-low dark:bg-dark-surface-container-low border-b border-light-outline-variant dark:border-dark-outline-variant">
+      <div class="flex flex-col gap-gutter-sm mb-gutter-lg">
+        <span class="font-mono text-mono-md text-light-secondary dark:text-dark-secondary uppercase" data-design-text-token="mono-md">Our Process</span>
+        <h2 class="font-headline text-headline-lg-mobile text-light-on-surface dark:text-dark-on-surface text-balance" data-design-text-token="headline-lg-mobile">From Idea to Launch in 4 Steps</h2>
+      </div>
+
+      <ol class="flex flex-col gap-gutter-lg">
+        <li class="pt-gutter-md border-t-2 border-light-secondary dark:border-dark-secondary flex flex-col gap-1">
+          <span class="font-mono text-mono-md text-light-secondary dark:text-dark-secondary tabular-nums" data-design-text-token="mono-md">01</span>
+          <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Discovery</h3>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">Deep dive into your business workflows, customer journey, and technical requirements.</p>
+        </li>
+        <li class="pt-gutter-md border-t-2 border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-1">
+          <span class="font-mono text-mono-md text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums" data-design-text-token="mono-md">02</span>
+          <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Design</h3>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">Architectural wireframes, high-craft UI systems, and interactive prototype sign-off.</p>
+        </li>
+        <li class="pt-gutter-md border-t-2 border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-1">
+          <span class="font-mono text-mono-md text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums" data-design-text-token="mono-md">03</span>
+          <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Develop</h3>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">Clean full-stack engineering with real-time ERP modules, speed optimization, and QA.</p>
+        </li>
+        <li class="pt-gutter-md border-t-2 border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-1">
+          <span class="font-mono text-mono-md text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums" data-design-text-token="mono-md">04</span>
+          <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Launch</h3>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">Zero-downtime deployment, team onboarding, analytics setup, and ongoing support.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- =========================================================
+         5. PORTFOLIO SHOWCASE (#showcase) — EXACT ORDER & ★ NEW
+         ========================================================= -->
+    <section id="showcase" class="py-12 px-gutter-md border-b border-light-outline-variant dark:border-dark-outline-variant">
+      <div class="flex flex-col gap-gutter-sm mb-gutter-lg">
+        <span class="font-mono text-mono-md text-light-secondary dark:text-dark-secondary uppercase" data-design-text-token="mono-md">Portfolio</span>
+        <h2 class="font-headline text-display-lg-mobile text-light-on-surface dark:text-dark-on-surface text-balance" data-design-text-token="display-lg-mobile">Projects That Speak Results</h2>
+        <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">
+          Real projects delivering exceptional digital experiences for real businesses.
+        </p>
+      </div>
+
+      <div class="flex flex-col gap-gutter-md">
+        <!-- 1. Brotherss Travels -->
+        <a href="https://brothersstravels.com/" target="_blank" rel="noopener noreferrer" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="relative p-gutter-md rounded-md border-2 border-light-secondary dark:border-dark-secondary bg-light-surface-container-lowest dark:bg-dark-surface-container flex flex-col gap-gutter-sm">
+          <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="absolute top-3 right-3 inline-flex items-center px-2.5 py-0.5 rounded-full bg-light-secondary dark:bg-dark-secondary text-light-on-secondary dark:text-dark-on-secondary">
+            <span class="font-mono text-mono-sm" data-design-text-token="mono-sm">★ New</span>
+          </span>
+          <header class="flex flex-col gap-0.5 pr-16">
+            <span class="font-mono text-mono-sm text-light-secondary dark:text-dark-secondary" data-design-text-token="mono-sm">Travel &amp; Transit Platform</span>
+            <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Brotherss Travels</h3>
+          </header>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">
+            Himalayan tour and mountain cab booking web platform featuring route packages, fare estimation, and booking inquiry workflows.
+          </p>
+          <footer class="pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between gap-2">
+            <span class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">Client: Mr. Sumit Ahlawat</span>
+            <span class="font-label text-label-lg text-light-secondary dark:text-dark-secondary shrink-0" data-design-text-token="label-lg">Visit Project →</span>
+          </footer>
+        </a>
+
+        <!-- 2. Rural Urban Skill Development Institute -->
+        <a href="https://www.dkcsm.org.in" target="_blank" rel="noopener noreferrer" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="p-gutter-md rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container flex flex-col gap-gutter-sm">
+          <header class="flex flex-col gap-0.5">
+            <span class="font-mono text-mono-sm text-light-secondary dark:text-dark-secondary" data-design-text-token="mono-sm">Institute Management ERP</span>
+            <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Rural Urban Skill Development Institute</h3>
+          </header>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">
+            Complete institute management ERP covering student enrollment, attendance, fee management, course scheduling, certifications, and comprehensive reporting.
+          </p>
+          <footer class="pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between gap-2">
+            <span class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">Client: Mr. Devender Kaushik</span>
+            <span class="font-label text-label-lg text-light-secondary dark:text-dark-secondary shrink-0" data-design-text-token="label-lg">Visit Project →</span>
+          </footer>
+        </a>
+
+        <!-- 3. Bright Eyes Welfare Education Society -->
+        <a href="https://www.bewes.org.in" target="_blank" rel="noopener noreferrer" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="p-gutter-md rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container flex flex-col gap-gutter-sm">
+          <header class="flex flex-col gap-0.5">
+            <span class="font-mono text-mono-sm text-light-secondary dark:text-dark-secondary" data-design-text-token="mono-sm">Education Society Website</span>
+            <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Bright Eyes Welfare Education Society</h3>
+          </header>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">
+            Professional education society website showcasing programs, admissions, events, and organizational impact — connecting communities with educational opportunities.
+          </p>
+          <footer class="pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between gap-2">
+            <span class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">Client: Mr. Anil Kumar</span>
+            <span class="font-label text-label-lg text-light-secondary dark:text-dark-secondary shrink-0" data-design-text-token="label-lg">Visit Project →</span>
+          </footer>
+        </a>
+
+        <!-- 4. Sakshit Electronics & Library -->
+        <a href="https://www.sakshitelectronics.com" target="_blank" rel="noopener noreferrer" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="p-gutter-md rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container flex flex-col gap-gutter-sm">
+          <header class="flex flex-col gap-0.5">
+            <span class="font-mono text-mono-sm text-light-secondary dark:text-dark-secondary" data-design-text-token="mono-sm">Stock Management &amp; Billing</span>
+            <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Sakshit Electronics &amp; Library</h3>
+          </header>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">
+            Complete Electronics Stock Management, automated Bill Maker, and Library Management Web Application — streamlining daily operations and inventory tracking.
+          </p>
+          <footer class="pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between gap-2">
+            <span class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">Client: Mr. Dixit Sharma</span>
+            <span class="font-label text-label-lg text-light-secondary dark:text-dark-secondary shrink-0" data-design-text-token="label-lg">Visit Project →</span>
+          </footer>
+        </a>
+
+        <!-- 5. Rajiv Gandhi Computer Shaksarta Mission -->
+        <a href="https://rdhimancoder.github.io/rgcsm/" target="_blank" rel="noopener noreferrer" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="p-gutter-md rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container flex flex-col gap-gutter-sm">
+          <header class="flex flex-col gap-0.5">
+            <span class="font-mono text-mono-sm text-light-secondary dark:text-dark-secondary" data-design-text-token="mono-sm">Institute&#39;s Landing Page Demo</span>
+            <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Rajiv Gandhi Computer Shaksarta Mission</h3>
+          </header>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">
+            A front-end development project aimed at redesigning the web presence for the Rajiv Gandhi Computer Saksharta Mission.
+          </p>
+          <footer class="pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between gap-2">
+            <span class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">Client: Dr. K. P. Singh</span>
+            <span class="font-label text-label-lg text-light-secondary dark:text-dark-secondary shrink-0" data-design-text-token="label-lg">Visit Project →</span>
+          </footer>
+        </a>
+
+        <!-- 6. MACS Academy -->
+        <a href="https://rdhimancoder.github.io/macs/" target="_blank" rel="noopener noreferrer" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="p-gutter-md rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container flex flex-col gap-gutter-sm">
+          <header class="flex flex-col gap-0.5">
+            <span class="font-mono text-mono-sm text-light-secondary dark:text-dark-secondary" data-design-text-token="mono-sm">Academy Website</span>
+            <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">MACS Academy</h3>
+          </header>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">
+            A front-end development project aimed at redesigning the web presence for the MACS Academy.
+          </p>
+          <footer class="pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between gap-2">
+            <span class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">Client: Mr. Rajesh Kangra</span>
+            <span class="font-label text-label-lg text-light-secondary dark:text-dark-secondary shrink-0" data-design-text-token="label-lg">Visit Project →</span>
+          </footer>
+        </a>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. BENEFITS SECTION (#benefits)
+         ========================================================= -->
+    <section id="benefits" class="py-12 px-gutter-md bg-light-surface-container-low dark:bg-dark-surface-container-low border-b border-light-outline-variant dark:border-dark-outline-variant">
+      <div class="flex flex-col gap-gutter-sm mb-gutter-lg">
+        <span class="font-mono text-mono-md text-light-secondary dark:text-dark-secondary uppercase" data-design-text-token="mono-md">Why Dhiman Codes</span>
+        <h2 class="font-headline text-headline-lg-mobile text-light-on-surface dark:text-dark-on-surface text-balance" data-design-text-token="headline-lg-mobile">The Dhiman Codes Advantage</h2>
+      </div>
+
+      <dl class="grid grid-cols-2 gap-gutter-sm mb-gutter-lg">
+        <div class="p-gutter-md rounded-DEFAULT border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container flex flex-col gap-1">
+          <dt class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="mono-sm">Page Speed Score</dt>
+          <dd class="font-headline text-headline-lg-mobile text-light-on-surface dark:text-dark-on-surface tabular-nums" data-design-text-token="headline-lg-mobile">98/100</dd>
+        </div>
+        <div class="p-gutter-md rounded-DEFAULT border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container flex flex-col gap-1">
+          <dt class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="mono-sm">SEO Score</dt>
+          <dd class="font-headline text-headline-lg-mobile text-light-on-surface dark:text-dark-on-surface tabular-nums" data-design-text-token="headline-lg-mobile">95/100</dd>
+        </div>
+        <div class="p-gutter-md rounded-DEFAULT border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container flex flex-col gap-1">
+          <dt class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="mono-sm">Uptime</dt>
+          <dd class="font-headline text-headline-lg-mobile text-success dark:text-success-bright tabular-nums" data-design-text-token="headline-lg-mobile">99.9%</dd>
+        </div>
+        <div class="p-gutter-md rounded-DEFAULT border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container flex flex-col gap-1">
+          <dt class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="mono-sm">Conversion Rate</dt>
+          <dd class="font-headline text-headline-lg-mobile text-light-secondary dark:text-dark-secondary tabular-nums" data-design-text-token="headline-lg-mobile">+180%</dd>
+        </div>
+      </dl>
+
+      <div class="divide-y divide-light-outline-variant dark:divide-dark-outline-variant border-y border-light-outline-variant dark:border-dark-outline-variant">
+        <div class="py-gutter-md flex flex-col gap-1">
+          <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">India-Wide Expertise</h3>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">Deep understanding of Indian payment gateways, GST billing compliance, regional mobile networks, and multi-city operations.</p>
+        </div>
+        <div class="py-gutter-md flex flex-col gap-1">
+          <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Dedicated Project Manager</h3>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">Direct communication with zero agency runaround—weekly progress builds, clear milestones, and fast turnaround.</p>
+        </div>
+        <div class="py-gutter-md flex flex-col gap-1">
+          <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Post-Launch Support</h3>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">Proactive security updates, staff training for ERP dashboards, and priority technical assistance after go-live.</p>
+        </div>
+        <div class="py-gutter-md flex flex-col gap-1">
+          <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Transparent Pricing</h3>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">Clear milestone-based quotes with zero hidden fees—you own 100% of your codebase, domain, and data.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         7. TESTIMONIALS SECTION (#testimonials)
+         ========================================================= -->
+    <section id="testimonials" class="py-12 px-gutter-md border-b border-light-outline-variant dark:border-dark-outline-variant">
+      <div class="flex flex-col gap-gutter-sm mb-gutter-lg">
+        <span class="font-mono text-mono-md text-light-secondary dark:text-dark-secondary uppercase" data-design-text-token="mono-md">Testimonials</span>
+        <h2 class="font-headline text-headline-lg-mobile text-light-on-surface dark:text-dark-on-surface text-balance" data-design-text-token="headline-lg-mobile">What Our Clients Say</h2>
+      </div>
+
+      <div class="flex flex-col gap-gutter-md">
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="p-gutter-md rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container flex flex-col gap-gutter-md">
+          <span class="font-mono text-mono-md text-light-secondary dark:text-dark-secondary" data-design-text-token="mono-md">★★★★★</span>
+          <p class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="body-md">
+            &#34;Dhiman Codes transformed our electronics showroom and library with a custom stock management and automated billing system. Daily inventory checks that took hours now happen in minutes.&#34;
+          </p>
+          <footer class="flex items-center gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant">
+            <span class="w-9 h-9 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary flex items-center justify-center font-mono text-mono-sm shrink-0" data-design-text-token="mono-sm">DS</span>
+            <div class="flex flex-col">
+              <span class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Dixit Sharma</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">Sakshit Electronics &amp; Library</span>
+            </div>
+          </footer>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="p-gutter-md rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container flex flex-col gap-gutter-md">
+          <span class="font-mono text-mono-md text-light-secondary dark:text-dark-secondary" data-design-text-token="mono-md">★★★★★</span>
+          <p class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="body-md">
+            &#34;Our welfare education society needed a credible, fast, and accessible website to reach students and donors. The team delivered ahead of schedule with extraordinary attention to detail.&#34;
+          </p>
+          <footer class="flex items-center gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant">
+            <span class="w-9 h-9 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary flex items-center justify-center font-mono text-mono-sm shrink-0" data-design-text-token="mono-sm">AK</span>
+            <div class="flex flex-col">
+              <span class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Anil Kumar</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">Bright Eyes Welfare Education Society</span>
+            </div>
+          </footer>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="p-gutter-md rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container flex flex-col gap-gutter-md">
+          <span class="font-mono text-mono-md text-light-secondary dark:text-dark-secondary" data-design-text-token="mono-md">★★★★★</span>
+          <p class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="body-md">
+            &#34;The institute management ERP handles student admissions, attendance, fees, and certifications seamlessly. It gave our staff complete operational visibility across every batch.&#34;
+          </p>
+          <footer class="flex items-center gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant">
+            <span class="w-9 h-9 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary flex items-center justify-center font-mono text-mono-sm shrink-0" data-design-text-token="mono-sm">DK</span>
+            <div class="flex flex-col">
+              <span class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Devender Kaushik</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">Rural Urban Skill Development Institute</span>
+            </div>
+          </footer>
+        </article>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         8. PRICING SECTION (#pricing)
+         ========================================================= -->
+    <section id="pricing" class="py-12 px-gutter-md bg-light-surface-container-low dark:bg-dark-surface-container-low border-b border-light-outline-variant dark:border-dark-outline-variant">
+      <div class="flex flex-col gap-gutter-sm mb-gutter-lg">
+        <span class="font-mono text-mono-md text-light-secondary dark:text-dark-secondary uppercase" data-design-text-token="mono-md">Pricing</span>
+        <h2 class="font-headline text-display-lg-mobile text-light-on-surface dark:text-dark-on-surface text-balance" data-design-text-token="display-lg-mobile">Simple, Transparent Pricing</h2>
+      </div>
+
+      <div class="flex flex-col gap-gutter-md">
+        <!-- Starter -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="p-gutter-md rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container flex flex-col gap-gutter-md">
+          <header class="flex flex-col gap-1">
+            <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Starter</h3>
+            <div class="flex items-center gap-gutter-sm">
+              <span class="font-headline text-headline-lg-mobile text-light-on-surface dark:text-dark-on-surface tabular-nums" data-design-text-token="headline-lg-mobile">₹10K</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="mono-sm">one-time</span>
+            </div>
+            <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">Ideal for startups, local businesses, and rapid digital launches.</p>
+          </header>
+          <ul class="flex flex-col gap-gutter-xs pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+            <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-success dark:text-success-bright" aria-hidden="true">check</span><span data-design-text-token="body-md">Up to 5 custom responsive pages</span></li>
+            <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-success dark:text-success-bright" aria-hidden="true">check</span><span data-design-text-token="body-md">Mobile-first UI &amp; fast load speed</span></li>
+            <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-success dark:text-success-bright" aria-hidden="true">check</span><span data-design-text-token="body-md">On-page SEO &amp; WhatsApp integration</span></li>
+            <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-success dark:text-success-bright" aria-hidden="true">check</span><span data-design-text-token="body-md">SSL setup &amp; 30-day launch support</span></li>
+          </ul>
+          <footer>
+            <a href="#cta" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-DEFAULT border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface">
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Choose Starter →</span>
+            </a>
+          </footer>
+        </article>
+
+        <!-- Professional -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="relative p-gutter-md rounded-md border-2 border-light-secondary dark:border-dark-secondary bg-light-surface-container-lowest dark:bg-dark-surface-container flex flex-col gap-gutter-md">
+          <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="absolute top-3 right-3 inline-flex items-center px-2.5 py-0.5 rounded-full bg-light-secondary dark:bg-dark-secondary text-light-on-secondary dark:text-dark-on-secondary">
+            <span class="font-mono text-mono-sm" data-design-text-token="mono-sm">Most Popular</span>
+          </span>
+          <header class="flex flex-col gap-1 pr-24">
+            <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Professional</h3>
+            <div class="flex items-center gap-gutter-sm">
+              <span class="font-headline text-headline-lg-mobile text-light-on-surface dark:text-dark-on-surface tabular-nums" data-design-text-token="headline-lg-mobile">₹55K</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="mono-sm">one-time</span>
+            </div>
+            <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">Full-stack web platforms, booking engines, and custom CMS workflows.</p>
+          </header>
+          <ul class="flex flex-col gap-gutter-xs pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+            <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-success dark:text-success-bright" aria-hidden="true">check</span><span data-design-text-token="body-md">Bespoke UI/UX + interactive 3D/motion</span></li>
+            <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-success dark:text-success-bright" aria-hidden="true">check</span><span data-design-text-token="body-md">Admin dashboard &amp; dynamic database</span></li>
+            <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-success dark:text-success-bright" aria-hidden="true">check</span><span data-design-text-token="body-md">Payment gateway &amp; booking workflows</span></li>
+            <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-success dark:text-success-bright" aria-hidden="true">check</span><span data-design-text-token="body-md">98+ PageSpeed &amp; 90-day priority support</span></li>
+          </ul>
+          <footer>
+            <a href="#cta" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-DEFAULT bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary">
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Start Professional →</span>
+            </a>
+          </footer>
+        </article>
+
+        <!-- Enterprise -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="p-gutter-md rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container flex flex-col gap-gutter-md">
+          <header class="flex flex-col gap-1">
+            <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Enterprise</h3>
+            <div class="flex items-center gap-gutter-sm">
+              <span class="font-headline text-headline-lg-mobile text-light-on-surface dark:text-dark-on-surface tabular-nums" data-design-text-token="headline-lg-mobile">₹1L+</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="mono-sm">custom</span>
+            </div>
+            <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">End-to-end ERP, multi-branch billing, and institutional management suites.</p>
+          </header>
+          <ul class="flex flex-col gap-gutter-xs pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+            <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-success dark:text-success-bright" aria-hidden="true">check</span><span data-design-text-token="body-md">Custom ERP, inventory &amp; GST billing</span></li>
+            <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-success dark:text-success-bright" aria-hidden="true">check</span><span data-design-text-token="body-md">Role-based access &amp; audit reporting</span></li>
+            <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-success dark:text-success-bright" aria-hidden="true">check</span><span data-design-text-token="body-md">Dedicated project manager &amp; SLA</span></li>
+            <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-success dark:text-success-bright" aria-hidden="true">check</span><span data-design-text-token="body-md">Staff onboarding &amp; annual maintenance</span></li>
+          </ul>
+          <footer>
+            <a href="#cta" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-DEFAULT border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface">
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Request Custom Quote →</span>
+            </a>
+          </footer>
+        </article>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         9. FAQ SECTION (#faq)
+         ========================================================= -->
+    <section id="faq" class="py-12 px-gutter-md border-b border-light-outline-variant dark:border-dark-outline-variant">
+      <div class="flex flex-col gap-gutter-sm mb-gutter-lg">
+        <span class="font-mono text-mono-md text-light-secondary dark:text-dark-secondary uppercase" data-design-text-token="mono-md">FAQ</span>
+        <h2 class="font-headline text-headline-lg-mobile text-light-on-surface dark:text-dark-on-surface text-balance" data-design-text-token="headline-lg-mobile">Frequently Asked Questions</h2>
+      </div>
+
+      <div data-component-id="accordion-group" data-component-type="accordion" data-component-variant="group" class="divide-y divide-light-outline-variant dark:divide-dark-outline-variant border-y border-light-outline-variant dark:border-dark-outline-variant">
+        <details name="faq-group" class="group py-gutter-md" open>
+          <summary class="flex items-center justify-between gap-gutter-sm cursor-pointer list-none py-1">
+            <span class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">How long does it take to build a website or ERP system?</span>
+            <span class="material-symbols-outlined text-title-lg text-light-on-surface-variant dark:text-dark-on-surface-variant transition-transform duration-state-change group-open:rotate-45 shrink-0" aria-hidden="true">add</span>
+          </summary>
+          <div class="pt-gutter-sm pr-4">
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">
+              Starter business websites launch in 1–2 weeks. Professional web platforms take 3–4 weeks, and custom ERP &amp; management systems are delivered in 4–8 weeks with weekly staging demos.
+            </p>
+          </div>
+        </details>
+
+        <details name="faq-group" class="group py-gutter-md">
+          <summary class="flex items-center justify-between gap-gutter-sm cursor-pointer list-none py-1">
+            <span class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Do you work with businesses across PAN India?</span>
+            <span class="material-symbols-outlined text-title-lg text-light-on-surface-variant dark:text-dark-on-surface-variant transition-transform duration-state-change group-open:rotate-45 shrink-0" aria-hidden="true">add</span>
+          </summary>
+          <div class="pt-gutter-sm pr-4">
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">
+              Yes—we serve clients across 15+ Indian cities remotely with structured video check-ins, WhatsApp updates, and cloud-hosted staging previews.
+            </p>
+          </div>
+        </details>
+
+        <details name="faq-group" class="group py-gutter-md">
+          <summary class="flex items-center justify-between gap-gutter-sm cursor-pointer list-none py-1">
+            <span class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">What tech stack do you use?</span>
+            <span class="material-symbols-outlined text-title-lg text-light-on-surface-variant dark:text-dark-on-surface-variant transition-transform duration-state-change group-open:rotate-45 shrink-0" aria-hidden="true">add</span>
+          </summary>
+          <div class="pt-gutter-sm pr-4">
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">
+              We build with modern open-source technologies including React, Next.js, Three.js / React Three Fiber, Tailwind CSS, Node.js, PostgreSQL, and edge CDNs for sub-second performance.
+            </p>
+          </div>
+        </details>
+
+        <details name="faq-group" class="group py-gutter-md">
+          <summary class="flex items-center justify-between gap-gutter-sm cursor-pointer list-none py-1">
+            <span class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Can you build custom ERP systems tailored to our workflow?</span>
+            <span class="material-symbols-outlined text-title-lg text-light-on-surface-variant dark:text-dark-on-surface-variant transition-transform duration-state-change group-open:rotate-45 shrink-0" aria-hidden="true">add</span>
+          </summary>
+          <div class="pt-gutter-sm pr-4">
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">
+              Absolutely. Every ERP—whether for stock &amp; GST billing, institute admissions, or fleet bookings—is architected from scratch around your exact operational rules.
+            </p>
+          </div>
+        </details>
+
+        <details name="faq-group" class="group py-gutter-md">
+          <summary class="flex items-center justify-between gap-gutter-sm cursor-pointer list-none py-1">
+            <span class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">How do payment milestones work?</span>
+            <span class="material-symbols-outlined text-title-lg text-light-on-surface-variant dark:text-dark-on-surface-variant transition-transform duration-state-change group-open:rotate-45 shrink-0" aria-hidden="true">add</span>
+          </summary>
+          <div class="pt-gutter-sm pr-4">
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">
+              We work on clear milestones: 40% to kick off discovery &amp; design, 30% on staging build approval, and 30% upon final production launch.
+            </p>
+          </div>
+        </details>
+
+        <details name="faq-group" class="group py-gutter-md">
+          <summary class="flex items-center justify-between gap-gutter-sm cursor-pointer list-none py-1">
+            <span class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Do you handle hosting, domains, and post-launch support?</span>
+            <span class="material-symbols-outlined text-title-lg text-light-on-surface-variant dark:text-dark-on-surface-variant transition-transform duration-state-change group-open:rotate-45 shrink-0" aria-hidden="true">add</span>
+          </summary>
+          <div class="pt-gutter-sm pr-4">
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">
+              Yes. We configure cloud hosting, SSL, automated backups, and DNS under your own accounts, and provide ongoing maintenance and feature support.
+            </p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         10. CTA SECTION (#cta)
+         ========================================================= -->
+    <section id="cta" class="py-12 px-gutter-md bg-light-surface-container-low dark:bg-dark-surface-container-low border-b border-light-outline-variant dark:border-dark-outline-variant text-center flex flex-col items-center gap-gutter-md">
+      <span class="font-mono text-mono-md text-light-secondary dark:text-dark-secondary uppercase" data-design-text-token="mono-md">Start a Conversation</span>
+      <h2 class="font-headline text-display-lg-mobile text-light-on-surface dark:text-dark-on-surface text-balance" data-design-text-token="display-lg-mobile">Ready to Build Something Amazing?</h2>
+      <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+        Tell us about your website or custom ERP requirements and get a clear architecture plan within 24 hours.
+      </p>
+      <div class="w-full flex flex-col gap-gutter-sm">
+        <a href="https://wa.me/917027457266" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-DEFAULT bg-light-secondary dark:bg-dark-secondary text-light-on-secondary dark:text-dark-on-secondary">
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">💬 Chat on WhatsApp</span>
+        </a>
+        <a href="mailto:rdhimancoder@gmail.com" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-DEFAULT border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface">
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">📧 Send an Email</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       11. FOOTER — 4-Column Structure + Vector SVG Social Icons
+       ========================================================= -->
+  <footer class="bg-light-surface dark:bg-dark-surface py-12 px-gutter-md">
+    <div class="grid grid-cols-2 gap-gutter-lg pb-gutter-lg border-b border-light-outline-variant dark:border-dark-outline-variant">
+      <div class="col-span-2 flex flex-col gap-gutter-xs">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="w-7 h-7 rounded-sm bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary flex items-center justify-center font-mono text-mono-sm" data-design-text-token="mono-sm">DC</span>
+          <span class="font-headline text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Dhiman Codes</span>
+        </div>
+        <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">
+          Custom web development and ERP software studio crafting high-performance digital systems across India.
+        </p>
+      </div>
+
+      <div class="flex flex-col gap-gutter-xs">
+        <h3 class="font-mono text-mono-sm text-light-on-surface dark:text-dark-on-surface uppercase" data-design-text-token="mono-sm">Services</h3>
+        <ul class="flex flex-col gap-1 font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+          <li><a href="#features" data-design-text-token="body-sm">Custom Websites</a></li>
+          <li><a href="#features" data-design-text-token="body-sm">UI/UX Engineering</a></li>
+          <li><a href="#features" data-design-text-token="body-sm">ERP &amp; Billing</a></li>
+          <li><a href="#features" data-design-text-token="body-sm">SEO &amp; Speed</a></li>
+        </ul>
+      </div>
+
+      <div class="flex flex-col gap-gutter-xs">
+        <h3 class="font-mono text-mono-sm text-light-on-surface dark:text-dark-on-surface uppercase" data-design-text-token="mono-sm">Projects</h3>
+        <ul class="flex flex-col gap-1 font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+          <li><a href="https://brothersstravels.com/" target="_blank" rel="noopener noreferrer" data-design-text-token="body-sm">Brotherss Travels</a></li>
+          <li><a href="https://www.dkcsm.org.in" target="_blank" rel="noopener noreferrer" data-design-text-token="body-sm">DKCSM ERP</a></li>
+          <li><a href="https://www.bewes.org.in" target="_blank" rel="noopener noreferrer" data-design-text-token="body-sm">Bright Eyes Society</a></li>
+          <li><a href="https://www.sakshitelectronics.com" target="_blank" rel="noopener noreferrer" data-design-text-token="body-sm">Sakshit Electronics</a></li>
+        </ul>
+      </div>
+
+      <div class="col-span-2 flex flex-col gap-gutter-xs">
+        <h3 class="font-mono text-mono-sm text-light-on-surface dark:text-dark-on-surface uppercase" data-design-text-token="mono-sm">Contact</h3>
+        <ul class="flex flex-col gap-1 font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+          <li><a href="mailto:rdhimancoder@gmail.com" data-design-text-token="body-sm">rdhimancoder@gmail.com</a></li>
+          <li><a href="tel:+917206850065" class="tabular-nums" data-design-text-token="body-sm">+91 72068 50065</a></li>
+          <li><a href="#faq" data-design-text-token="body-sm">Privacy Policy</a></li>
+          <li><span data-design-text-token="body-sm">Pan India Service</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="pt-gutter-md flex flex-col items-center gap-gutter-md">
+      <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant text-center" data-design-text-token="body-sm">
+        © 2026 Dhiman Codes. All rights reserved.
+      </p>
+      <div class="flex items-center gap-gutter-lg">
+        <a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="X / Twitter" class="text-light-on-surface-variant dark:text-dark-on-surface-variant">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></svg>
+        </a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="text-light-on-surface-variant dark:text-dark-on-surface-variant">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path></svg>
+        </a>
+        <a href="https://github.com/rdhimancoder" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="text-light-on-surface-variant dark:text-dark-on-surface-variant">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"></path></svg>
+        </a>
+        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="text-light-on-surface-variant dark:text-dark-on-surface-variant">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"></path></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       MOBILE INTERACTIVE SCRIPTS: THEME, ROTATING PHRASES, LENIS & THREE.JS
+       ========================================================= -->
+  <script>
+    (function () {
+      var htmlEl = document.documentElement;
+      var themeBtn = document.getElementById('theme-toggle');
+      var themeIcon = document.getElementById('theme-icon');
+      var isDark = true;
+
+      try {
+        var saved = localStorage.getItem('dhiman-theme');
+        if (saved === 'light') isDark = false;
+      } catch (e) {}
+
+      function applyTheme(dark) {
+        isDark = dark;
+        if (dark) {
+          htmlEl.classList.add('dark');
+          themeIcon.textContent = '☀️';
+        } else {
+          htmlEl.classList.remove('dark');
+          themeIcon.textContent = '🌙';
+        }
+        try {
+          localStorage.setItem('dhiman-theme', dark ? 'dark' : 'light');
+        } catch (e) {}
+        if (window.__updateStudioTheme) window.__updateStudioTheme(dark);
+      }
+
+      applyTheme(isDark);
+      themeBtn.addEventListener('click', function () { applyTheme(!isDark); });
+
+      var mobileBtn = document.getElementById('mobile-menu-btn');
+      var mobileMenu = document.getElementById('mobile-menu');
+      mobileBtn.addEventListener('click', function () {
+        var expanded = mobileBtn.getAttribute('aria-expanded') === 'true';
+        mobileBtn.setAttribute('aria-expanded', String(!expanded));
+        mobileMenu.classList.toggle('hidden');
+      });
+      mobileMenu.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', function () {
+          mobileMenu.classList.add('hidden');
+          mobileBtn.setAttribute('aria-expanded', 'false');
+        });
+      });
+
+      var phrases = ['Load Instantly', 'Drive More Sales', 'Rank on Google', 'Scale Effortlessly', 'Convert Visitors', 'Outperform Rivals'];
+      var phraseEl = document.getElementById('rotating-phrase');
+      var phraseIdx = 0;
+      setInterval(function () {
+        phraseIdx = (phraseIdx + 1) % phrases.length;
+        phraseEl.classList.remove('phrase-animate');
+        void phraseEl.offsetWidth;
+        phraseEl.textContent = phrases[phraseIdx];
+        phraseEl.classList.add('phrase-animate');
+      }, 2600);
+
+      if (typeof Lenis !== 'undefined') {
+        var lenis = new Lenis({ duration: 1.0, smoothWheel: true });
+        function raf(time) { lenis.raf(time); requestAnimationFrame(raf); }
+        requestAnimationFrame(raf);
+      }
+
+      var canvas = document.getElementById('studio-canvas');
+      if (typeof THREE === 'undefined' || !canvas) return;
+
+      var scene = new THREE.Scene();
+      var camera = new THREE.PerspectiveCamera(52, window.innerWidth / window.innerHeight, 0.1, 100);
+      var baseCamPos = { x: 0, y: 2.35, z: 6.4 };
+      camera.position.set(baseCamPos.x, baseCamPos.y, baseCamPos.z);
+
+      var renderer = new THREE.WebGLRenderer({ canvas: canvas, antialias: true, alpha: true });
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+      renderer.setSize(window.innerWidth, window.innerHeight);
+
+      var ambientLight = new THREE.AmbientLight(0xffffff, 0.5);
+      scene.add(ambientLight);
+      var keyLight = new THREE.DirectionalLight(0xe0ecff, 0.9);
+      keyLight.position.set(3, 6, 4);
+      scene.add(keyLight);
+
+      var lampOn = true;
+      var lampLight = new THREE.PointLight(0xffb86c, 2.2, 7);
+      lampLight.position.set(-1.35, 1.9, 0.25);
+      scene.add(lampLight);
+
+      var gridHelper = new THREE.GridHelper(16, 20, 0x3b82f6, 0x272a34);
+      scene.add(gridHelper);
+
+      var studioGroup = new THREE.Group();
+      studioGroup.position.set(0, 0.45, 0);
+      scene.add(studioGroup);
+
+      var deskMat = new THREE.MeshStandardMaterial({ color: 0x181b22, roughness: 0.4, metalness: 0.2 });
+      var legMat = new THREE.MeshStandardMaterial({ color: 0x0b0c0f, roughness: 0.3, metalness: 0.6 });
+      var deskTop = new THREE.Mesh(new THREE.BoxGeometry(3.6, 0.1, 1.7), deskMat);
+      deskTop.position.set(0, 1.0, 0);
+      studioGroup.add(deskTop);
+
+      var screenCanvas = document.createElement('canvas');
+      screenCanvas.width = 512;
+      screenCanvas.height = 320;
+      var sctx = screenCanvas.getContext('2d');
+      var screenMode = 'ERP';
+
+      function drawScreenTexture(mode) {
+        sctx.fillStyle = '#0b0c0f';
+        sctx.fillRect(0, 0, 512, 320);
+        sctx.fillStyle = '#181b22';
+        sctx.fillRect(0, 0, 512, 34);
+        sctx.fillStyle = '#60a5fa';
+        sctx.font = 'bold 14px monospace';
+        sctx.fillText(mode === 'ERP' ? 'DHIMAN ERP // LIVE' : 'STUDIO // App.tsx', 16, 22);
+        if (mode === 'ERP') {
+          for (var b = 0; b < 10; b++) {
+            var h = 50 + ((b * 41) % 140);
+            sctx.fillStyle = b % 2 === 0 ? '#60a5fa' : '#2563eb';
+            sctx.fillRect(36 + b * 44, 280 - h, 26, h);
+          }
+        } else {
+          sctx.fillStyle = '#34d399';
+          sctx.font = '16px monospace';
+          sctx.fillText('<DeskScene lamp={true} />', 24, 110);
+          sctx.fillStyle = '#e4e4e7';
+          sctx.fillText('export default DhimanStudio;', 24, 145);
+        }
+      }
+      drawScreenTexture('ERP');
+      var screenTex = new THREE.CanvasTexture(screenCanvas);
+
+      var interactiveObjects = [];
+      var standMat = new THREE.MeshStandardMaterial({ color: 0x272a34, metalness: 0.5, roughness: 0.4 });
+      var bezelMat = new THREE.MeshStandardMaterial({ color: 0x09090b, roughness: 0.3 });
+
+      var monitorStand = new THREE.Mesh(new THREE.BoxGeometry(0.16, 0.36, 0.12), standMat);
+      monitorStand.position.set(0, 1.23, -0.45);
+      studioGroup.add(monitorStand);
+
+      var mainBezel = new THREE.Mesh(new THREE.BoxGeometry(1.7, 0.98, 0.06), bezelMat);
+      mainBezel.position.set(0, 1.68, -0.4);
+      mainBezel.userData = { propId: 'monitor' };
+      studioGroup.add(mainBezel);
+      interactiveObjects.push(mainBezel);
+
+      var mainScreen = new THREE.Mesh(new THREE.PlaneGeometry(1.6, 0.88), new THREE.MeshBasicMaterial({ map: screenTex }));
+      mainScreen.position.set(0, 1.68, -0.365);
+      mainScreen.userData = { propId: 'monitor' };
+      studioGroup.add(mainScreen);
+      interactiveObjects.push(mainScreen);
+
+      var lampBase = new THREE.Mesh(new THREE.CylinderGeometry(0.16, 0.18, 0.05, 24), legMat);
+      lampBase.position.set(-1.25, 1.075, -0.2);
+      lampBase.userData = { propId: 'lamp' };
+      studioGroup.add(lampBase);
+      interactiveObjects.push(lampBase);
+
+      var lampArm = new THREE.Mesh(new THREE.CylinderGeometry(0.025, 0.025, 0.85, 12), standMat);
+      lampArm.position.set(-1.25, 1.48, -0.2);
+      studioGroup.add(lampArm);
+
+      var lampHeadMat = new THREE.MeshStandardMaterial({ color: 0xffd29d, emissive: 0xffa94d, emissiveIntensity: 0.9 });
+      var lampHead = new THREE.Mesh(new THREE.ConeGeometry(0.18, 0.26, 20), lampHeadMat);
+      lampHead.position.set(-1.15, 1.9, -0.05);
+      lampHead.rotation.z = -0.5;
+      lampHead.userData = { propId: 'lamp' };
+      studioGroup.add(lampHead);
+      interactiveObjects.push(lampHead);
+
+      window.__updateStudioTheme = function (dark) {
+        scene.background = new THREE.Color(dark ? 0x0b0c0f : 0xf8f8f6);
+        ambientLight.intensity = dark ? 0.5 : 0.85;
+        deskMat.color.setHex(dark ? 0x181b22 : 0xe2e2dd);
+      };
+      window.__updateStudioTheme(isDark);
+
+      var hudMessage = document.getElementById('hud-message');
+      var btnLamp = document.getElementById('btn-lamp');
+      var btnMonitor = document.getElementById('btn-monitor');
+
+      function toggleLamp() {
+        lampOn = !lampOn;
+        lampLight.intensity = lampOn ? 2.2 : 0;
+        lampHeadMat.emissiveIntensity = lampOn ? 0.9 : 0.05;
+        btnLamp.textContent = 'Lamp: ' + (lampOn ? 'ON' : 'OFF');
+        hudMessage.textContent = lampOn ? 'Warm studio desk lamp illuminated.' : 'Desk lamp dimmed.';
+      }
+      function toggleMonitor() {
+        screenMode = screenMode === 'ERP' ? 'CODE' : 'ERP';
+        drawScreenTexture(screenMode);
+        screenTex.needsUpdate = true;
+        btnMonitor.textContent = 'Screen: ' + screenMode;
+        hudMessage.textContent = screenMode === 'ERP' ? 'Inspecting live Dhiman ERP.' : 'Inspecting React Three Fiber code.';
+      }
+      btnLamp.addEventListener('click', toggleLamp);
+      btnMonitor.addEventListener('click', toggleMonitor);
+
+      var raycaster = new THREE.Raycaster();
+      var pointer = new THREE.Vector2();
+      canvas.addEventListener('click', function (e) {
+        var rect = canvas.getBoundingClientRect();
+        pointer.x = ((e.clientX - rect.left) / rect.width) * 2 - 1;
+        pointer.y = -((e.clientY - rect.top) / rect.height) * 2 + 1;
+        raycaster.setFromCamera(pointer, camera);
+        var hits = raycaster.intersectObjects(interactiveObjects);
+        if (hits.length > 0) {
+          var prop = hits[0].object.userData.propId;
+          if (prop === 'lamp') toggleLamp();
+          else if (prop === 'monitor') toggleMonitor();
+        }
+      });
+
+      var scrollProgress = 0;
+      window.addEventListener('scroll', function () {
+        var heroH = document.getElementById('hero').offsetHeight || 700;
+        scrollProgress = Math.min(Math.max(window.scrollY / heroH, 0), 1);
+      }, { passive: true });
+
+      window.addEventListener('resize', function () {
+        camera.aspect = window.innerWidth / window.innerHeight;
+        camera.updateProjectionMatrix();
+        renderer.setSize(window.innerWidth, window.innerHeight);
+      });
+
+      function animate() {
+        requestAnimationFrame(animate);
+        camera.position.z = baseCamPos.z - scrollProgress * 2.8;
+        camera.position.y = baseCamPos.y - scrollProgress * 0.35;
+        camera.lookAt(0, 1.5, -0.2);
+        renderer.render(scene, camera);
+      }
+      animate();
+    })();
+  </script>
+
+
+</body></html>
