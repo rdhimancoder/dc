@@ -1,4 +1,4 @@
-import React, { Component, useEffect, useMemo, useRef, useState } from 'react';
+import React, { Component, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { Canvas, ThreeEvent, useFrame, useThree } from '@react-three/fiber';
 import * as THREE from 'three';
 
@@ -150,7 +150,7 @@ const DeskSceneContent: React.FC<DeskSceneContentProps> = ({
   screenMode,
   onPropInteract,
 }) => {
-  const { camera, size, scene } = useThree();
+  const { camera, size, scene, gl } = useThree();
   const [hoveredProp, setHoveredProp] = useState<StudioPropId | null>(null);
   const scrollProgressRef = useRef(0);
   const targetParallaxRef = useRef({ x: 0, y: 0 });
@@ -159,8 +159,58 @@ const DeskSceneContent: React.FC<DeskSceneContentProps> = ({
   const lampGroupRef = useRef<THREE.Group>(null);
   const notebookGroupRef = useRef<THREE.Group>(null);
   const mugGroupRef = useRef<THREE.Group>(null);
+  const scaleTargetRef = useRef(new THREE.Vector3(1, 1, 1));
+  const bgColorRef = useRef(new THREE.Color(isDark ? '#0B0C0F' : '#F8F8F6'));
+  const lookAtVecRef = useRef(new THREE.Vector3());
 
   const isMobile = size.width < 1024;
+
+  // Shared geometries & lighter Lambert materials to speed up first-frame shader compilation
+  const sharedAssets = useMemo(() => {
+    const boxGeo = new THREE.BoxGeometry(1, 1, 1);
+    const planeGeo = new THREE.PlaneGeometry(1, 1);
+    const cylinderGeo = new THREE.CylinderGeometry(1, 1, 1, 12);
+    const coneGeo = new THREE.ConeGeometry(1, 1, 12);
+
+    const screenBezelMat = new THREE.MeshLambertMaterial({ color: '#09090B' });
+    const keyboardPadMat = new THREE.MeshLambertMaterial();
+    const keyboardBaseMat = new THREE.MeshLambertMaterial({ color: '#27272A' });
+    const keyboardKeysMat = new THREE.MeshLambertMaterial({
+      color: '#3F3F46',
+      emissive: '#2563EB',
+      emissiveIntensity: 0.22,
+    });
+    const notebookSpiralMat = new THREE.MeshLambertMaterial({ color: '#E4E4E7' });
+    const coffeeMat = new THREE.MeshLambertMaterial({ color: '#5C3A21' });
+
+    return {
+      boxGeo,
+      planeGeo,
+      cylinderGeo,
+      coneGeo,
+      screenBezelMat,
+      keyboardPadMat,
+      keyboardBaseMat,
+      keyboardKeysMat,
+      notebookSpiralMat,
+      coffeeMat,
+    };
+  }, []);
+
+  useEffect(() => {
+    return () => {
+      sharedAssets.boxGeo.dispose();
+      sharedAssets.planeGeo.dispose();
+      sharedAssets.cylinderGeo.dispose();
+      sharedAssets.coneGeo.dispose();
+      sharedAssets.screenBezelMat.dispose();
+      sharedAssets.keyboardPadMat.dispose();
+      sharedAssets.keyboardBaseMat.dispose();
+      sharedAssets.keyboardKeysMat.dispose();
+      sharedAssets.notebookSpiralMat.dispose();
+      sharedAssets.coffeeMat.dispose();
+    };
+  }, [sharedAssets]);
 
   // Dynamic monitor canvas texture
   const { monitorTexture, monitorCanvas } = useMemo(() => {
@@ -170,6 +220,8 @@ const DeskSceneContent: React.FC<DeskSceneContentProps> = ({
     drawMonitorCanvas(c, 'ERP');
     const tex = new THREE.CanvasTexture(c);
     tex.colorSpace = THREE.SRGBColorSpace;
+    tex.minFilter = THREE.LinearFilter;
+    tex.generateMipmaps = false;
     return { monitorTexture: tex, monitorCanvas: c };
   }, []);
 
@@ -180,8 +232,17 @@ const DeskSceneContent: React.FC<DeskSceneContentProps> = ({
     drawLaptopCanvas(c);
     const tex = new THREE.CanvasTexture(c);
     tex.colorSpace = THREE.SRGBColorSpace;
+    tex.minFilter = THREE.LinearFilter;
+    tex.generateMipmaps = false;
     return tex;
   }, []);
+
+  useEffect(() => {
+    return () => {
+      monitorTexture.dispose();
+      laptopTexture.dispose();
+    };
+  }, [monitorTexture, laptopTexture]);
 
   useEffect(() => {
     drawMonitorCanvas(monitorCanvas, screenMode);
@@ -189,8 +250,22 @@ const DeskSceneContent: React.FC<DeskSceneContentProps> = ({
   }, [screenMode, monitorCanvas, monitorTexture]);
 
   useEffect(() => {
-    scene.background = new THREE.Color(isDark ? '#0B0C0F' : '#F8F8F6');
-  }, [isDark, scene]);
+    bgColorRef.current.set(isDark ? '#0B0C0F' : '#F8F8F6');
+    scene.background = bgColorRef.current;
+    sharedAssets.keyboardPadMat.color.set(isDark ? '#111318' : '#D4D4D8');
+  }, [isDark, scene, sharedAssets]);
+
+  useLayoutEffect(() => {
+    if (isMobile) {
+      camera.position.set(0, 2.35, 6.4);
+      lookAtVecRef.current.set(0, 1.45, -0.2);
+      camera.lookAt(lookAtVecRef.current);
+    } else {
+      camera.position.set(2.2, 2.15, 5.4);
+      lookAtVecRef.current.set(1.15, 1.35, -0.2);
+      camera.lookAt(lookAtVecRef.current);
+    }
+  }, [camera, isMobile]);
 
   useEffect(() => {
     document.body.style.cursor = hoveredProp ? 'pointer' : 'auto';
@@ -250,37 +325,35 @@ const DeskSceneContent: React.FC<DeskSceneContentProps> = ({
       camera.position.x = basePos.x + currentParallaxRef.current.x * 0.65;
       camera.position.y = basePos.y - sp * 0.35 + currentParallaxRef.current.y * 0.5;
       camera.position.z = basePos.z - sp * 2.8;
-      camera.lookAt(0, 1.45, -0.2);
+      lookAtVecRef.current.set(0, 1.45, -0.2);
+      camera.lookAt(lookAtVecRef.current);
     } else {
       const basePos = { x: 2.2, y: 2.15, z: 5.4 };
       camera.position.x = basePos.x + currentParallaxRef.current.x - sp * 0.85;
       camera.position.y = basePos.y - sp * 0.45 + currentParallaxRef.current.y;
       camera.position.z = basePos.z - sp * 3.4;
-      camera.lookAt(1.15, 1.35, -0.2);
+      lookAtVecRef.current.set(1.15, 1.35, -0.2);
+      camera.lookAt(lookAtVecRef.current);
     }
 
     // Subtle hover scale feedback on interactive props
     if (lampGroupRef.current) {
       const targetScale = hoveredProp === 'lamp' ? 1.06 : 1;
-      lampGroupRef.current.scale.lerp(
-        new THREE.Vector3(targetScale, targetScale, targetScale),
-        damping
-      );
+      scaleTargetRef.current.set(targetScale, targetScale, targetScale);
+      lampGroupRef.current.scale.lerp(scaleTargetRef.current, damping);
     }
     if (notebookGroupRef.current) {
       const targetScale = hoveredProp === 'notebook' ? 1.07 : 1;
-      notebookGroupRef.current.scale.lerp(
-        new THREE.Vector3(targetScale, targetScale, targetScale),
-        damping
-      );
+      scaleTargetRef.current.set(targetScale, targetScale, targetScale);
+      notebookGroupRef.current.scale.lerp(scaleTargetRef.current, damping);
     }
     if (mugGroupRef.current) {
       const targetScale = hoveredProp === 'mug' ? 1.08 : 1;
-      mugGroupRef.current.scale.lerp(
-        new THREE.Vector3(targetScale, targetScale, targetScale),
-        damping
-      );
+      scaleTargetRef.current.set(targetScale, targetScale, targetScale);
+      mugGroupRef.current.scale.lerp(scaleTargetRef.current, damping);
     }
+
+    void gl;
   });
 
   const handlePointerOver = (propId: StudioPropId) => (e: ThreeEvent<PointerEvent>) => {
@@ -311,7 +384,7 @@ const DeskSceneContent: React.FC<DeskSceneContentProps> = ({
       <pointLight position={[-3, 3, -2]} intensity={isDark ? 1.8 : 0.9} distance={14} color="#3B82F6" />
 
       {/* Floor Grid */}
-      <gridHelper args={[18, 24, gridMain, gridSub]} position={[0, 0, 0]} />
+      <gridHelper args={[16, 16, gridMain, gridSub]} position={[0, 0, 0]} />
 
       {/* Studio Desk Group */}
       <group
@@ -319,37 +392,40 @@ const DeskSceneContent: React.FC<DeskSceneContentProps> = ({
         position={isMobile ? [0, 0.4, 0] : [1.15, 0, 0]}
       >
         {/* Warm Lamp Point Light */}
-        <pointLight
-          position={[-1.25, 1.85, 0.1]}
-          intensity={lampOn ? 3.2 : 0}
-          distance={7}
-          color="#FFB86C"
-        />
+        {lampOn && (
+          <pointLight
+            position={[-1.25, 1.85, 0.1]}
+            intensity={3.2}
+            distance={7}
+            color="#FFB86C"
+          />
+        )}
 
         {/* Desk Top */}
-        <mesh position={[0, 1.0, 0]}>
-          <boxGeometry args={[3.8, 0.1, 1.8]} />
-          <meshStandardMaterial color={deskColor} roughness={0.42} metalness={0.18} />
+        <mesh position={[0, 1.0, 0]} geometry={sharedAssets.boxGeo} scale={[3.8, 0.1, 1.8]}>
+          <meshLambertMaterial color={deskColor} />
         </mesh>
 
         {/* Desk Legs */}
         {[-1.75, 1.75].map((lx) =>
           [-0.75, 0.75].map((lz) => (
-            <mesh key={`${lx}-${lz}`} position={[lx, 0.5, lz]}>
-              <boxGeometry args={[0.08, 1.0, 0.08]} />
-              <meshStandardMaterial color={legColor} roughness={0.35} metalness={0.55} />
+            <mesh
+              key={`${lx}-${lz}`}
+              position={[lx, 0.5, lz]}
+              geometry={sharedAssets.boxGeo}
+              scale={[0.08, 1.0, 0.08]}
+            >
+              <meshLambertMaterial color={legColor} />
             </mesh>
           ))
         )}
 
         {/* Monitor Stand */}
-        <mesh position={[0, 1.23, -0.45]}>
-          <boxGeometry args={[0.16, 0.36, 0.12]} />
-          <meshStandardMaterial color={standColor} metalness={0.5} roughness={0.4} />
+        <mesh position={[0, 1.23, -0.45]} geometry={sharedAssets.boxGeo} scale={[0.16, 0.36, 0.12]}>
+          <meshLambertMaterial color={standColor} />
         </mesh>
-        <mesh position={[0, 1.06, -0.43]}>
-          <boxGeometry args={[0.52, 0.025, 0.32]} />
-          <meshStandardMaterial color={standColor} metalness={0.5} roughness={0.4} />
+        <mesh position={[0, 1.06, -0.43]} geometry={sharedAssets.boxGeo} scale={[0.52, 0.025, 0.32]}>
+          <meshLambertMaterial color={standColor} />
         </mesh>
 
         {/* Main Interactive Monitor */}
@@ -358,17 +434,13 @@ const DeskSceneContent: React.FC<DeskSceneContentProps> = ({
           onPointerOut={handlePointerOut}
           onClick={handleClick('monitor')}
         >
-          <mesh position={[0, 1.68, -0.4]}>
-            <boxGeometry args={[1.72, 1.0, 0.06]} />
-            <meshStandardMaterial
-              color="#09090B"
-              roughness={0.3}
-              emissive={hoveredProp === 'monitor' ? '#2563EB' : '#000000'}
-              emissiveIntensity={hoveredProp === 'monitor' ? 0.35 : 0}
-            />
-          </mesh>
-          <mesh position={[0, 1.68, -0.365]}>
-            <planeGeometry args={[1.6, 0.88]} />
+          <mesh
+            position={[0, 1.68, -0.4]}
+            geometry={sharedAssets.boxGeo}
+            scale={[1.72, 1.0, 0.06]}
+            material={sharedAssets.screenBezelMat}
+          />
+          <mesh position={[0, 1.68, -0.365]} geometry={sharedAssets.planeGeo} scale={[1.6, 0.88, 1]}>
             <meshBasicMaterial map={monitorTexture} />
           </mesh>
         </group>
@@ -381,41 +453,40 @@ const DeskSceneContent: React.FC<DeskSceneContentProps> = ({
           onPointerOut={handlePointerOut}
           onClick={handleClick('laptop')}
         >
-          <mesh position={[0, 0, 0]}>
-            <boxGeometry args={[0.85, 0.04, 0.58]} />
-            <meshStandardMaterial
-              color={standColor}
-              metalness={0.5}
-              roughness={0.35}
-              emissive={hoveredProp === 'laptop' ? '#2563EB' : '#000000'}
-              emissiveIntensity={hoveredProp === 'laptop' ? 0.3 : 0}
-            />
+          <mesh position={[0, 0, 0]} geometry={sharedAssets.boxGeo} scale={[0.85, 0.04, 0.58]}>
+            <meshLambertMaterial color={standColor} />
           </mesh>
           <group position={[0, 0.27, -0.27]} rotation={[-0.22, 0, 0]}>
-            <mesh>
-              <boxGeometry args={[0.85, 0.54, 0.03]} />
-              <meshStandardMaterial color="#09090B" roughness={0.3} />
-            </mesh>
-            <mesh position={[0, 0, 0.018]}>
-              <planeGeometry args={[0.78, 0.46]} />
+            <mesh
+              geometry={sharedAssets.boxGeo}
+              scale={[0.85, 0.54, 0.03]}
+              material={sharedAssets.screenBezelMat}
+            />
+            <mesh position={[0, 0, 0.018]} geometry={sharedAssets.planeGeo} scale={[0.78, 0.46, 1]}>
               <meshBasicMaterial map={laptopTexture} />
             </mesh>
           </group>
         </group>
 
         {/* Mechanical Keyboard & Desk Pad */}
-        <mesh position={[-0.05, 1.055, 0.25]}>
-          <boxGeometry args={[1.35, 0.01, 0.56]} />
-          <meshStandardMaterial color={isDark ? '#111318' : '#D4D4D8'} roughness={0.85} />
-        </mesh>
-        <mesh position={[-0.05, 1.08, 0.24]}>
-          <boxGeometry args={[0.95, 0.045, 0.34]} />
-          <meshStandardMaterial color="#27272A" roughness={0.45} />
-        </mesh>
-        <mesh position={[-0.05, 1.106, 0.24]}>
-          <boxGeometry args={[0.88, 0.012, 0.28]} />
-          <meshStandardMaterial color="#3F3F46" emissive="#2563EB" emissiveIntensity={0.22} />
-        </mesh>
+        <mesh
+          position={[-0.05, 1.055, 0.25]}
+          geometry={sharedAssets.boxGeo}
+          scale={[1.35, 0.01, 0.56]}
+          material={sharedAssets.keyboardPadMat}
+        />
+        <mesh
+          position={[-0.05, 1.08, 0.24]}
+          geometry={sharedAssets.boxGeo}
+          scale={[0.95, 0.045, 0.34]}
+          material={sharedAssets.keyboardBaseMat}
+        />
+        <mesh
+          position={[-0.05, 1.106, 0.24]}
+          geometry={sharedAssets.boxGeo}
+          scale={[0.88, 0.012, 0.28]}
+          material={sharedAssets.keyboardKeysMat}
+        />
 
         {/* Interactive Desk Lamp */}
         <group
@@ -425,17 +496,14 @@ const DeskSceneContent: React.FC<DeskSceneContentProps> = ({
           onPointerOut={handlePointerOut}
           onClick={handleClick('lamp')}
         >
-          <mesh position={[0, 0.025, 0]}>
-            <cylinderGeometry args={[0.16, 0.18, 0.05, 24]} />
-            <meshStandardMaterial color={legColor} metalness={0.55} roughness={0.3} />
+          <mesh position={[0, 0.025, 0]} geometry={sharedAssets.cylinderGeo} scale={[0.17, 0.05, 0.17]}>
+            <meshLambertMaterial color={legColor} />
           </mesh>
-          <mesh position={[0, 0.44, 0]}>
-            <cylinderGeometry args={[0.025, 0.025, 0.85, 12]} />
-            <meshStandardMaterial color={standColor} metalness={0.6} roughness={0.35} />
+          <mesh position={[0, 0.44, 0]} geometry={sharedAssets.cylinderGeo} scale={[0.025, 0.85, 0.025]}>
+            <meshLambertMaterial color={standColor} />
           </mesh>
-          <mesh position={[0.1, 0.85, 0.15]} rotation={[0.3, 0, -0.5]}>
-            <coneGeometry args={[0.18, 0.26, 20]} />
-            <meshStandardMaterial
+          <mesh position={[0.1, 0.85, 0.15]} rotation={[0.3, 0, -0.5]} geometry={sharedAssets.coneGeo} scale={[0.18, 0.26, 0.18]}>
+            <meshLambertMaterial
               color="#FFD29D"
               emissive="#FFA94D"
               emissiveIntensity={lampOn ? 0.95 : 0.06}
@@ -452,19 +520,16 @@ const DeskSceneContent: React.FC<DeskSceneContentProps> = ({
           onPointerOut={handlePointerOut}
           onClick={handleClick('notebook')}
         >
-          <mesh>
-            <boxGeometry args={[0.42, 0.06, 0.56]} />
-            <meshStandardMaterial
-              color="#2563EB"
-              roughness={0.65}
-              emissive={hoveredProp === 'notebook' ? '#60A5FA' : '#000000'}
-              emissiveIntensity={hoveredProp === 'notebook' ? 0.35 : 0}
-            />
+          <mesh geometry={sharedAssets.boxGeo} scale={[0.42, 0.06, 0.56]}>
+            <meshLambertMaterial color="#2563EB" />
           </mesh>
-          <mesh position={[0.16, 0.04, 0.02]} rotation={[0, 0, Math.PI / 2]}>
-            <cylinderGeometry args={[0.012, 0.012, 0.38, 10]} />
-            <meshStandardMaterial color="#E4E4E7" metalness={0.7} roughness={0.2} />
-          </mesh>
+          <mesh
+            position={[0.16, 0.04, 0.02]}
+            rotation={[0, 0, Math.PI / 2]}
+            geometry={sharedAssets.cylinderGeo}
+            scale={[0.012, 0.38, 0.012]}
+            material={sharedAssets.notebookSpiralMat}
+          />
         </group>
 
         {/* Interactive Coffee Mug */}
@@ -475,19 +540,15 @@ const DeskSceneContent: React.FC<DeskSceneContentProps> = ({
           onPointerOut={handlePointerOut}
           onClick={handleClick('mug')}
         >
-          <mesh>
-            <cylinderGeometry args={[0.095, 0.085, 0.18, 20]} />
-            <meshStandardMaterial
-              color={isDark ? '#E4E4E7' : '#18181B'}
-              roughness={0.35}
-              emissive={hoveredProp === 'mug' ? '#60A5FA' : '#000000'}
-              emissiveIntensity={hoveredProp === 'mug' ? 0.3 : 0}
-            />
+          <mesh geometry={sharedAssets.cylinderGeo} scale={[0.09, 0.18, 0.09]}>
+            <meshLambertMaterial color={isDark ? '#E4E4E7' : '#18181B'} />
           </mesh>
-          <mesh position={[0, 0.085, 0]}>
-            <cylinderGeometry args={[0.082, 0.082, 0.015, 20]} />
-            <meshStandardMaterial color="#5C3A21" roughness={0.2} />
-          </mesh>
+          <mesh
+            position={[0, 0.085, 0]}
+            geometry={sharedAssets.cylinderGeo}
+            scale={[0.082, 0.015, 0.082]}
+            material={sharedAssets.coffeeMat}
+          />
         </group>
       </group>
     </>
@@ -503,6 +564,8 @@ export const StudioScene3D: React.FC<StudioScene3DProps> = ({
   onToggleMonitor,
 }) => {
   const [webglSupported] = useState<boolean>(() => isWebGLAvailable());
+  const isMobileViewport =
+    typeof window !== 'undefined' ? window.innerWidth < 1024 : false;
 
   const fallbackUI = (
     <div className="absolute inset-0 flex items-center justify-end p-6 md:p-12 pointer-events-none">
@@ -568,9 +631,9 @@ export const StudioScene3D: React.FC<StudioScene3DProps> = ({
     <div id="studio-canvas-wrapper" className="absolute inset-0 w-full h-full">
       <WebGLErrorBoundary fallback={fallbackUI}>
         <Canvas
-          dpr={[1, 2]}
+          dpr={isMobileViewport ? [1, 1.25] : [1, 1.5]}
           camera={{ fov: 45, near: 0.1, far: 100, position: [2.2, 2.15, 5.4] }}
-          gl={{ antialias: true, alpha: true, powerPreference: 'high-performance' }}
+          gl={{ antialias: false, alpha: true, powerPreference: 'high-performance' }}
         >
           <DeskSceneContent
             isDark={isDark}

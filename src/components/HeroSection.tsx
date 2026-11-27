@@ -1,7 +1,11 @@
-import React, { useEffect, useState } from 'react';
+import React, { Suspense, useEffect, useState } from 'react';
 import { X, Monitor, Lightbulb, ArrowUpRight } from 'lucide-react';
 import { CYCLING_PHRASES, HERO_STATS } from '../data/studioData';
-import { ScreenMode, StudioPropId, StudioScene3D } from './StudioScene3D';
+import type { ScreenMode, StudioPropId } from './StudioScene3D';
+
+const StudioScene3D = React.lazy(() =>
+  import('./StudioScene3D').then((module) => ({ default: module.StudioScene3D }))
+);
 
 interface HeroSectionProps {
   isDark: boolean;
@@ -71,14 +75,23 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ isDark, onNavigate }) 
       className="relative min-h-screen w-full overflow-hidden border-b border-light-outline-variant dark:border-dark-outline-variant flex flex-col justify-end lg:justify-center"
     >
       {/* Live 3D Studio Scene */}
-      <StudioScene3D
-        isDark={isDark}
-        lampOn={lampOn}
-        screenMode={screenMode}
-        onPropInteract={handlePropInteract}
-        onToggleLamp={handleToggleLamp}
-        onToggleMonitor={handleToggleMonitor}
-      />
+      <Suspense
+        fallback={
+          <div
+            aria-hidden="true"
+            className="absolute inset-0 bg-gradient-to-br from-light-surface-container-low via-light-surface to-light-surface-container dark:from-dark-surface-container-low dark:via-dark-surface dark:to-dark-surface-container animate-pulse"
+          />
+        }
+      >
+        <StudioScene3D
+          isDark={isDark}
+          lampOn={lampOn}
+          screenMode={screenMode}
+          onPropInteract={handlePropInteract}
+          onToggleLamp={handleToggleLamp}
+          onToggleMonitor={handleToggleMonitor}
+        />
+      </Suspense>
 
       {/* Responsive Readability Scrim (Vertical on Mobile, Horizontal on Desktop) */}
       <div
