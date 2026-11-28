@@ -5,4 +5,4 @@ Disallow: /private/
 Disallow: /api/
 Disallow: /*?*sort=
 
-Sitemap: https://rdhimancoder.github.io/dhiman.codes/sitemap.xml
+Sitemap: https://rdhimancoder.github.io/dc/sitemap.xml
