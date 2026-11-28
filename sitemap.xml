@@ -3,7 +3,7 @@
   
   <!-- Homepage -->
   <url>
-    <loc>https://rdhimancoder.github.io/dhiman.codes/</loc>
+    <loc>https://dhimancodes.vercel.app/</loc>
     <lastmod>2026-08-27</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
@@ -11,14 +11,14 @@
 
   <!-- Core Pages -->
   <url>
-    <loc>https://rdhimancoder.github.io/dhiman.codes/about</loc>
+    <loc>https://dhimancodes.vercel.app/#features</loc>
     <lastmod>2026-08-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://rdhimancoder.github.io/dhiman.codes/services</loc>
+    <loc>https://dhimancodes.vercel.app/#showcase</loc>
     <lastmod>2026-08-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -26,7 +26,7 @@
 
   <!-- Blog / Content Hub -->
   <url>
-    <loc>https://rdhimancoder.github.io/dhiman.codes/blog</loc>
+    <loc>https://dhimancodes.vercel.app/#benefits</loc>
     <lastmod>2026-08-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -34,7 +34,7 @@
 
   <!-- Contact Page -->
   <url>
-    <loc>https://rdhimancoder.github.io/dhiman.codes/#cta</loc>
+    <loc>https://dhimancodes.vercel.app/#cta</loc>
     <lastmod>2026-08-23</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
